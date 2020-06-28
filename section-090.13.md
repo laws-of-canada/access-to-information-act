@@ -1,0 +1,21 @@
+## 90.13 · Contracts over $10,000
+
+(1) Within 30 days after the end of the quarter in which a contract that is in relation to the activities of the Service and that has a value of more than $10,000 is entered into, the Chief Administrator shall cause to be published in electronic form the following information:
+
+(a) the subject matter of the contract;
+
+(b) the names of the parties;
+
+(c) the contract period;
+
+(d) the value of the contract; and
+
+(e) the reference number assigned to the contract, if any.
+
+Contracts of $10,000 or less
+
+(2) Within 30 days after the end of the quarter in which a contract — that has been entered into in relation to the activities of the Service and that has a value of $10,000 or less — is amended so that its value exceeds $10,000, the Chief Administrator shall cause to be published in electronic form the information referred to in paragraphs (1)(a) to (e) with respect to the contract as amended.
+
+Increase or decrease in value of contract
+
+(3) Within 30 days after the end of the quarter in which a contract referred to in subsection (1) or (2) is amended so that its value is increased or decreased, the Chief Administrator shall cause to be published in electronic form the value of the contract as amended.

@@ -1,0 +1,13 @@
+## 90.06 · Incidental expenditures — judges
+
+Within 30 days after the end of the quarter in which any incidental expenditure incurred by any judge of the Supreme Court is reimbursed under subsection 27(1) of the Judges Act, the Registrar shall cause to be published in electronic form the following information:
+
+(a) the total amount of the incidental expenditures reimbursed;
+
+(b) the number of judges to whom a reimbursement was made;
+
+(c) a detailed description of each class of incidental expenditures reimbursed;
+
+(d) the number of judges who received a reimbursement for each class of incidental expenditures; and
+
+(e) the applicable guidelines.

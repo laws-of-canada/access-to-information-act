@@ -1,0 +1,3 @@
+## 71.13 · Security of persons, infrastructure and goods
+
+The Speaker of the Senate, the Speaker of the House of Commons or the person or committee designated for the purposes of paragraph 71.08(a), as applicable, is not required to cause to be published any of the information or any part of the information referred to in any of sections 71.09 to 71.11 if the Speaker of the Senate or the Speaker of the House of Commons, as applicable, determines, after receiving the advice of the Parliamentary Protective Service or any administrative unit of the Senate or of the House of Commons, that the publication could compromise the security of persons, infrastructure or goods in the parliamentary precinct, as defined in section 79.51 of the Parliament of Canada Act.

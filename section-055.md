@@ -1,0 +1,15 @@
+## 55 · Rank, powers and duties generally
+
+(1) The Information Commissioner shall rank as and have all the powers of a deputy head of a department, shall engage exclusively in the duties of the office of Information Commissioner under this Part or under any other Act of Parliament and shall not hold any other office under Her Majesty for reward or engage in any other employment for reward.
+
+Salary and expenses
+
+(2) The Information Commissioner shall be paid a salary equal to the salary of a judge of the Federal Court, other than the Chief Justice of that Court, and is entitled to be paid reasonable travel and living expenses incurred in the performance of duties under this Part or under any other Act of Parliament.
+
+Pension benefits
+
+(3) The provisions of the Public Service Superannuation Act, other than those relating to tenure of office, apply to the Information Commissioner, except that a person appointed as Information Commissioner from outside the public service, as defined in the Public Service Superannuation Act, may, by notice in writing given to the President of the Treasury Board not more than sixty days after the date of appointment, elect to participate in the pension plan provided in the Diplomatic Service (Special) Superannuation Act, in which case the provisions of that Act, other than those relating to tenure of office, apply to the Information Commissioner from the date of appointment and the provisions of the Public Service Superannuation Act do not apply.
+
+Other benefits
+
+(4) The Information Commissioner is deemed to be employed in the federal public administration for the purposes of the Government Employees Compensation Act and any regulations made under section 9 of the Aeronautics Act.

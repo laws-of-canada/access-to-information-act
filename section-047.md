@@ -1,0 +1,11 @@
+## 47 · Court to take precautions against disclosing
+
+(1) In any proceedings before the Court arising from an application under section 41 or 44, the Court shall take every reasonable precaution, including, when appropriate, receiving representations ex parte and conducting hearings in camera, to avoid the disclosure by the Court or any person of
+
+(a) any information or other material on the basis of which the head of a government institution would be authorized to refuse to disclose a part of a record requested under this Part; or
+
+(b) any information as to whether a record exists where the head of a government institution, in refusing to disclose the record under this Part, does not indicate whether it exists.
+
+Disclosure of offence authorized
+
+(2) The Court may disclose to the appropriate authority information relating to the commission of an offence against a law of Canada or a province by a director, an officer or an employee of a government institution if, in the Court’s opinion, there is evidence of such an offence.

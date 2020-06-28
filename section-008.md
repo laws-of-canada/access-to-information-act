@@ -1,0 +1,15 @@
+## 8 · Transfer of request
+
+(1) Where a government institution receives a request for access to a record under this Part and the head of the institution considers that another government institution has a greater interest in the record, the head of the institution may, subject to such conditions as may be prescribed by regulation, within fifteen days after the request is received, transfer the request and, if necessary, the record to the other government institution, in which case the head of the institution transferring the request shall give written notice of the transfer to the person who made the request.
+
+Deeming provision
+
+(2) For the purposes of section 7, where a request is transferred under subsection (1), the request shall be deemed to have been made to the government institution to which it was transferred on the day the government institution to which the request was originally made received it.
+
+Meaning of greater interest
+
+(3) For the purpose of subsection (1), a government institution has a greater interest in a record if
+
+(a) the record was originally produced in or for the institution; or
+
+(b) in the case of a record not originally produced in or for a government institution, the institution was the first government institution to receive the record or a copy thereof.

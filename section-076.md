@@ -1,0 +1,17 @@
+## 76 · Hospitality expenses
+
+Within 30 days after the end of the month in which any expenses incurred by a minister, any of his or her ministerial advisers or any member of his or her ministerial staff for a hospitality activity are reimbursed, the minister shall cause to be published in electronic form the following information:
+
+(a) the name of the minister, the ministerial adviser or the ministerial staff member, as applicable;
+
+(b) the purpose of the hospitality activity;
+
+(c) the date of the hospitality activity;
+
+(d) the municipality in which the hospitality activity took place;
+
+(e) the name of any commercial establishment or vendor involved in the hospitality activity;
+
+(f) the number of persons who attended the hospitality activity; and
+
+(g) the total amount of the expenses for the hospitality activity.

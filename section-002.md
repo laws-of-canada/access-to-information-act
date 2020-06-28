@@ -1,0 +1,15 @@
+## 2 · Purpose of Act
+
+(1) The purpose of this Act is to enhance the accountability and transparency of federal institutions in order to promote an open and democratic society and to enable public debate on the conduct of those institutions.
+
+Specific purposes of Parts 1 and 2
+
+(2) In furtherance of that purpose,
+
+(a) Part 1 extends the present laws of Canada to provide a right of access to information in records under the control of a government institution in accordance with the principles that government information should be available to the public, that necessary exceptions to the right of access should be limited and specific and that decisions on the disclosure of government information should be reviewed independently of government; and
+
+(b) Part 2 sets out requirements for the proactive publication of information.
+
+Complementary procedures
+
+(3) This Act is also intended to complement and not replace existing procedures for access to government information and is not intended to limit in any way access to the type of government information that is normally available to the general public.

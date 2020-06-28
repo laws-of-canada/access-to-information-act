@@ -1,0 +1,23 @@
+## 75 · Travel expenses
+
+Within 30 days after the end of the month in which any travel expenses incurred by a minister, any of his or her ministerial advisers or any member of his or her ministerial staff are reimbursed, the minister shall cause to be published in electronic form the following information:
+
+(a) the name of the minister, the ministerial adviser or the ministerial staff member, as applicable;
+
+(b) the purpose of the travel;
+
+(c) the dates of the travel;
+
+(d) the places visited;
+
+(e) the total cost for each of the following classes of expenses, including the costs for any other person such as a spouse or dependant who participated in the travel:
+
+(i) transportation,
+
+(ii) lodging,
+
+(iii) meals and any incidental expenses, and
+
+(iv) other expenses; and
+
+(f) the total amount of the travel expenses.

@@ -1,0 +1,23 @@
+## 71.05 · Travel expenses
+
+Within 90 days after the end of the quarter in which any travel expenses incurred by a member of the House of Commons are reimbursed, the Speaker of the House of Commons shall cause to be published on the House of Commons’ website the following information:
+
+(a) the member’s name;
+
+(b) the purpose of the travel;
+
+(c) the dates of the travel;
+
+(d) the places visited;
+
+(e) the total cost for each of the following classes of expenses, including the costs for any other person such as a spouse or dependant who participated in the travel:
+
+(i) transportation,
+
+(ii) lodging,
+
+(iii) meals and any incidental expenses, and
+
+(iv) other expenses; and
+
+(f) the total amount for all travel expenses.

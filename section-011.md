@@ -1,0 +1,7 @@
+## 11 · Application fee
+
+(1) Subject to this section, a person who makes a request for access to a record under this Part shall pay, at the time the request is made, any application fee of not more than $25, that may be prescribed by regulation.
+
+Waiver
+
+(2) The head of a government institution to which a request for access to a record is made under this Part may waive the requirement to pay a fee or a part of a fee under this section or may refund a fee or a part of a fee paid under this section.

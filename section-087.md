@@ -1,0 +1,23 @@
+## 87 · Grants and contributions over $25,000
+
+(1) Within 30 days after the end of the quarter in which an agreement or arrangement is entered into with respect to a grant or contribution that is in relation to the activities of a government entity, that was authorized by Parliament under an appropriation Act and that has a value of more than $25,000, the head of the government entity shall cause to be published in electronic form the following information:
+
+(a) the names of the parties;
+
+(b) the municipality, province and country where the recipient resides or, in the case of a corporation or organization, where its head office is located or where it carries on business;
+
+(c) the purpose of the grant or contribution;
+
+(d) the date of the agreement or arrangement;
+
+(e) the value of the grant or contribution; and
+
+(f) any other information that, in accordance with Treasury Board policies, must be published.
+
+Grants and contributions of $25,000 or less
+
+(2) Within 30 days after the end of the quarter in which an agreement or arrangement — that was entered into in relation to the activities of a government entity, that was authorized by Parliament under an appropriation Act and that has a value of $25,000 or less — is amended so that the value of the grant or contribution exceeds $25,000, the head of the entity shall cause to be published in electronic form the information referred to in paragraphs (1)(a) to (f) with respect to the amended agreement or arrangement.
+
+Increase or decrease in value of grant or contribution
+
+(3) Within 30 days after the end of the quarter in which an agreement or arrangement referred to in subsection (1) or (2) is amended so that the value of the grant or contribution is increased or decreased, the head of the government entity shall cause to be published in electronic form the value of the grant or contribution as amended.

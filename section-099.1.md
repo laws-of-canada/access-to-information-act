@@ -1,0 +1,3 @@
+## 99.1 · Review and report
+
+A committee referred to in section 99 shall undertake a review of this Act within one year after the day on which this section comes into force and every five years after the review is undertaken, and shall submit a report on each review to the Senate, the House of Commons or both Houses of Parliament, as the case may be, including a statement of any changes the committee would recommend.

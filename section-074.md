@@ -1,0 +1,11 @@
+## 74 · Briefing materials
+
+A minister shall cause to be published in electronic form
+
+(a) within 120 days after the appointment of the minister, the package of briefing materials that is prepared for the minister by a government institution for the purpose of enabling the minister to assume the powers, duties and functions of his or her office;
+
+(b) within 30 days after the end of the month in which any memorandum prepared by a government institution for the minister is received by his or her office, the title and reference number of each memorandum that is received;
+
+(c) within 30 days after the last sitting day of the House of Commons in June and December or, respectively, no later than July 31 or January 31 if the House of Commons is not sitting in June or December, the package of question period notes that were prepared by a government institution for the minister and that were in use on the last sitting day of the month in question; and
+
+(d) within 120 days after the minister’s appearance before a committee of Parliament, the package of briefing materials that is prepared by a government institution for the minister for the purpose of that appearance.

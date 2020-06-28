@@ -1,0 +1,3 @@
+## 65 · No summons
+
+The Information Commissioner or any person acting on behalf or under the direction of the Commissioner is not a competent or compellable witness, in respect of any matter coming to the knowledge of the Commissioner or that person as a result of performing any duties or functions under this Part during an investigation, in any proceedings other than a prosecution for an offence under this Part, a prosecution for an offence under section 131 of the Criminal Code (perjury) in respect of a statement made under this Part, a review before the Court under this Part or an appeal therefrom.

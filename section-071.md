@@ -1,0 +1,21 @@
+## 71 · Governor in Council
+
+The Governor in Council may make regulations
+
+(a) prescribing limitations in respect of the format in which records are to be provided under subsection 4(2.1);
+
+(b) prescribing limitations in respect of records that can be produced from machine readable records for the purpose of subsection 4(3);
+
+(c) prescribing the procedure to be followed in making and responding to a request for access to a record under this Part;
+
+(d) prescribing, for the purpose of subsection 8(1), the conditions under which a request may be transferred from one government institution to another;
+
+(e) prescribing a fee for the purposes of subsection 11(1);
+
+(f) prescribing, for the purpose of subsection 12(1), the manner or place in which access to a record or a part of a record shall be given;
+
+(g) specifying investigative bodies for the purpose of paragraph 16(1)(a);
+
+(h) specifying classes of investigations for the purpose of paragraph 16(4)(c); and
+
+(i) prescribing the procedures to be followed by the Information Commissioner and any person acting on behalf or under the direction of the Information Commissioner in examining or obtaining copies of records relevant to an investigation of a complaint in respect of a refusal to disclose a record or a part of a record under paragraph 13(1)(a) or (b) or section 15.

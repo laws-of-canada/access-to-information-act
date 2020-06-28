@@ -1,0 +1,21 @@
+## 27 · Notice to third parties
+
+(1) If the head of a government institution intends to disclose a record requested under this Part that contains or that the head has reason to believe might contain trade secrets of a third party, information described in paragraph 20(1)(b) or (b.1) that was supplied by a third party, or information the disclosure of which the head can reasonably foresee might effect a result described in paragraph 20(1)(c) or (d) in respect of a third party, the head shall make every reasonable effort to give the third party written notice of the request and of the head’s intention to disclose within 30 days after the request is received.
+
+Waiver of notice
+
+(2) Any third party to whom a notice is required to be given under subsection (1) in respect of an intended disclosure may waive the requirement, and where the third party has consented to the disclosure the third party shall be deemed to have waived the requirement.
+
+Contents of notice
+
+(3) A notice given under subsection (1) shall include
+
+(a) a statement that the head of the government institution giving the notice intends to release a record or a part thereof that might contain material or information described in subsection (1);
+
+(b) a description of the contents of the record or part thereof that, as the case may be, belong to, were supplied by or relate to the third party to whom the notice is given; and
+
+(c) a statement that the third party may, within twenty days after the notice is given, make representations to the head of the government institution that has control of the record as to why the record or part thereof should not be disclosed.
+
+Extension of time limit
+
+(4) The head of a government institution may extend the time limit set out in subsection (1) in respect of a request under this Part where the time limit set out in section 7 is extended under paragraph 9(1)(a) or (b) in respect of the same request, but any extension under this subsection shall be for a period no longer than the period of the extension under section 9.

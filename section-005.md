@@ -1,0 +1,23 @@
+## 5 · Publication on government institutions
+
+(1) The designated Minister shall cause to be published, on a periodic basis not less frequently than once each year, a publication containing
+
+(a) a description of the organization and responsibilities of each government institution, including details on the programs and functions of each division or branch of each government institution;
+
+(b) a description of all classes of records under the control of each government institution in sufficient detail to facilitate the exercise of the right of access under this Part;
+
+(c) a description of all manuals used by employees of each government institution in administering or carrying out any of the programs or activities of the government institution; and
+
+(d) the title and address of the appropriate officer for each government institution to whom requests for access to records under this Part should be sent.
+
+Bulletin
+
+(2) The designated Minister shall cause to be published, at least twice each year, a bulletin to bring the material contained in the publication published under subsection (1) up to date and to provide to the public other useful information relating to the operation of this Act.
+
+Descriptions in publication and bulletins
+
+(3) Any description that is required to be included in the publication or bulletins published under subsection (1) or (2) may be formulated in such a manner that the description does not itself constitute information on the basis of which the head of a government institution would be authorized to refuse to disclose a part of a record requested under this Part.
+
+Publication and bulletin to be made available
+
+(4) The designated Minister shall cause the publication referred to in subsection (1) and the bulletin referred to in subsection (2) to be made available throughout Canada in conformity with the principle that every person is entitled to reasonable access thereto.

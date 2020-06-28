@@ -1,0 +1,43 @@
+## 36 · Powers of Information Commissioner in carrying out investigations
+
+(1) The Information Commissioner has, in relation to the carrying out of the investigation of any complaint under this Part, power
+
+(a) to summon and enforce the appearance of persons before the Information Commissioner and compel them to give oral or written evidence on oath and to produce such documents and things as the Commissioner deems requisite to the full investigation and consideration of the complaint, in the same manner and to the same extent as a superior court of record;
+
+(b) to administer oaths;
+
+(c) to receive and accept such evidence and other information, whether on oath or by affidavit or otherwise, as the Information Commissioner sees fit, whether or not the evidence or information is or would be admissible in a court of law;
+
+(d) to enter any premises occupied by any government institution on satisfying any security requirements of the institution relating to the premises;
+
+(e) to converse in private with any person in any premises entered pursuant to paragraph (d) and otherwise carry out therein such inquiries within the authority of the Information Commissioner under this Part as the Commissioner sees fit; and
+
+(f) to examine or obtain copies of or extracts from books or other records found in any premises entered pursuant to paragraph (d) containing any matter relevant to the investigation.
+
+For greater certainty
+
+(1.1) For greater certainty, the Information Commissioner may, during the investigation of any complaint under this Part, consult the Privacy Commissioner and may, in the course of the consultation, disclose to him or her personal information.
+
+Access to records
+
+(2) Despite any other Act of Parliament, any privilege under the law of evidence, solicitor-client privilege or the professional secrecy of advocates and notaries and litigation privilege, and subject to subsection (2.1), the Information Commissioner may, during the investigation of any complaint under this Part, examine any record to which this Part applies that is under the control of a government institution, and no such record may be withheld from the Commissioner on any grounds.
+
+Protected information — solicitors, advocates and notaries
+
+(2.1) The Information Commissioner may examine a record that contains information that is subject to solicitor-client privilege or the professional secrecy of advocates and notaries or to litigation privilege only if the head of a government institution refuses to disclose the record under section 23.
+
+For greater certainty
+
+(2.2) For greater certainty, the disclosure by the head of a government institution to the Information Commissioner of a record that contains information that is subject to solicitor-client privilege or the professional secrecy of advocates and notaries or to litigation privilege does not constitute a waiver of those privileges or that professional secrecy.
+
+Evidence in other proceedings
+
+(3) Except in a prosecution of a person for an offence under section 131 of the Criminal Code (perjury) in respect of a statement made under this Part, in a prosecution for an offence under section 67, in a review before the Court under this Part or in an appeal from such proceedings, evidence given by a person in proceedings under this Part and evidence of the existence of the proceedings is inadmissible against that person in a court or in any other proceedings.
+
+Witness fees
+
+(4) Any person summoned to appear before the Information Commissioner pursuant to this section is entitled in the discretion of the Commissioner to receive the like fees and allowances for so doing as if summoned to attend before the Federal Court.
+
+Return of documents, etc.
+
+(5) Any document or thing produced pursuant to this section by any person or government institution shall be returned by the Information Commissioner within ten days after a request is made to the Commissioner by that person or government institution, but nothing in this subsection precludes the Commissioner from again requiring its production in accordance with this section.

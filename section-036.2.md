@@ -1,0 +1,3 @@
+## 36.2 · Consulting Privacy Commissioner
+
+If the Information Commissioner intends to make an order requiring the head of a government institution to disclose a record or a part of a record that the head of the institution refuses to disclose under subsection 19(1), the Information Commissioner shall consult the Privacy Commissioner and may, in the course of the consultation, disclose to him or her personal information.

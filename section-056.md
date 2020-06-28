@@ -1,0 +1,11 @@
+## 56 · Appointment of Assistant Information Commissioner
+
+(1) The Governor in Council may, on the recommendation of the Information Commissioner, appoint one or more Assistant Information Commissioners.
+
+Tenure of office and removal of Assistant Information Commissioner
+
+(2) Subject to this section, an Assistant Information Commissioner holds office during good behaviour for a term not exceeding five years.
+
+Further terms
+
+(3) An Assistant Information Commissioner, on the expiration of a first or any subsequent term of office, is eligible to be re-appointed for a further term not exceeding five years.

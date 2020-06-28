@@ -1,0 +1,3 @@
+## 26 · Refusal of access if information to be published
+
+The head of a government institution may refuse to disclose any record requested under this Part or any part of a record if the head of the institution believes on reasonable grounds that the material in the record or in part of the record will be published by a government institution, agent of the Government of Canada or minister of the Crown — other than under Part 2 — within 90 days after the request is made or within any further period of time that may be necessary for printing or translating the material for the purpose of printing it.
