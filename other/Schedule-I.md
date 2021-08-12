@@ -262,6 +262,10 @@ Energy Supplies Allocation Board
 
 Office de répartition des approvisionnements d’énergie
 
+Federal Economic Development Agency for Northern Ontario
+
+Agence fédérale de développement économique pour le Nord de l’Ontario
+
 Federal Economic Development Agency for Southern Ontario
 
 Agence fédérale de développement économique pour le Sud de l’Ontario
@@ -469,6 +473,10 @@ Bureau du surintendant des institutions financières
 Oshawa Port Authority
 
 Administration portuaire d’Oshawa
+
+Pacific Economic Development Agency of Canada
+
+Agence de développement économique du Pacifique Canada
 
 Parks Canada Agency
 
