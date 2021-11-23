@@ -230,6 +230,10 @@ Civilian Review and Complaints Commission for the Royal Canadian Mounted Police
 
 Commission civile d’examen et de traitement des plaintes relatives à la Gendarmerie royale du Canada
 
+College of Immigration and Citizenship Consultants
+
+Collège des consultants en immigration et en citoyenneté
+
 College of Patent Agents and Trademark Agents
 
 Collège des agents de brevets et des agents de marques de commerce
