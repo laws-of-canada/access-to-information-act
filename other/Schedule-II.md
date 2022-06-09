@@ -376,6 +376,12 @@ Loi de 1992 sur le transport des marchandises dangereuses
 
 subsection 24(4)
 
+Underused Housing Tax Act
+
+Loi sur la taxe sur les logements sous-utilisés
+
+section 32
+
 Witness Protection Program Act
 
 Loi sur le Programme de protection des témoins
