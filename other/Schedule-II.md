@@ -328,6 +328,12 @@ Loi sur la Gendarmerie royale du Canada
 
 subsection 45.47(1)
 
+Select Luxury Items Tax Act
+
+Loi sur la taxe sur certains biens de luxe
+
+section 91
+
 Sex Offender Information Registration Act
 
 Loi sur l’enregistrement de renseignements sur les délinquants sexuels
