@@ -42,6 +42,8 @@ Definition of aboriginal government
 
 (g) a Maanulth Government, within the meaning of subsection 2(2) of the Maanulth First Nations Final Agreement Act;
 
-(h) Sioux Valley Dakota Oyate Government, within the meaning of subsection 2(2) of the Sioux Valley Dakota Nation Governance Act; or
+(h) Sioux Valley Dakota Oyate Government, within the meaning of subsection 2(2) of the Sioux Valley Dakota Nation Governance Act;
 
-(i) the council of a participating First Nation, as defined in section 2 of the Anishinabek Nation Education Agreement Act.
+(i) the council of a participating First Nation, as defined in section 2 of the Anishinabek Nation Education Agreement Act; or
+
+(j) a First Nation Government or the Anishinabek Nation Government, as defined in section 2 of the Anishinabek Nation Governance Agreement Act, or an Anishinaabe Institution, within the meaning of section 1.1 of the Agreement, as defined in section 2 of that Act.
