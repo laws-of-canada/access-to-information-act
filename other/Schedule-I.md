@@ -294,6 +294,10 @@ First Nations Financial Management Board
 
 Conseil de gestion financière des premières nations
 
+First Nations Infrastructure Institute
+
+Institut des infrastructures des premières nations
+
 First Nations Tax Commission
 
 Commission de la fiscalité des premières nations
