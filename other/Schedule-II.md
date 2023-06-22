@@ -292,6 +292,12 @@ Loi sur la sûreté et la réglementation nucléaires
 
 paragraphs 44(1)(d) and 48(b)
 
+Online News Act
+
+Loi sur les nouvelles en ligne
+
+subsections 55(2) and 58(4)
+
 Parliament of Canada Act
 
 Loi sur le Parlement du Canada
