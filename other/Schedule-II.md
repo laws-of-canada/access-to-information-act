@@ -28,6 +28,12 @@ Loi sur la Banque de développement du Canada
 
 section 37
 
+Canada Business Corporations Act
+
+Loi canadienne sur les sociétés par actions
+
+subsection 266.1(1)
+
 Canada Deposit Insurance Corporation Act
 
 Loi sur la Société d’assurance-dépôts du Canada
