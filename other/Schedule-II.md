@@ -232,6 +232,12 @@ Loi sur les pêches
 
 subsections 61.2(1) and (2)
 
+Global Minimum Tax Act
+
+Loi sur l’impôt minimum mondial
+
+section 121
+
 Greenhouse Gas Pollution Pricing Act
 
 Loi sur la tarification de la pollution causée par les gaz à effet de serre

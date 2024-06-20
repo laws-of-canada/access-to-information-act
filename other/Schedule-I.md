@@ -48,6 +48,10 @@ Department of Health
 
 Ministère de la Santé
 
+Department of Housing, Infrastructure and Communities
+
+Ministère du Logement, de l’Infrastructure et des Collectivités
+
 Department of Indigenous Services
 
 Ministère des Services aux Autochtones
@@ -413,10 +417,6 @@ Tribunal des droits de surface du Nunavut
 Nunavut Water Board
 
 Office des eaux du Nunavut
-
-Office of Infrastructure of Canada
-
-Bureau de l’infrastructure du Canada
 
 Office of Privatization and Regulatory Affairs
 
