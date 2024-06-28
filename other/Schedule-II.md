@@ -172,6 +172,12 @@ Loi sur le ministère de l’Industrie
 
 subsection 16(2)
 
+Digital Services Tax Act
+
+Loi sur la taxe sur les services numériques
+
+section 108
+
 DNA Identification Act
 
 Loi sur l’identification par les empreintes génétiques
