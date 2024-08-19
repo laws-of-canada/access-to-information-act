@@ -1,10 +1,10 @@
 ## 69.1 · Certificate under Canada Evidence Act
 
-(1) Where a certificate under section 38.13 of the Canada Evidence Act prohibiting the disclosure of information contained in a record is issued before a complaint is filed under this Part in respect of a request for access to that information, this Part does not apply to that information.
+(1) If a certificate under section 38.13 or 38.41 of the Canada Evidence Act prohibiting the disclosure of information contained in a record is issued before a complaint is filed under this Part in respect of a request for access to that information, this Part does not apply to that information.
 
 Certificate following filing of complaint
 
-(2) Notwithstanding any other provision of this Part, where a certificate under section 38.13 of the Canada Evidence Act prohibiting the disclosure of information contained in a record is issued after the filing of a complaint under this Part in relation to a request for access to that information,
+(2) Despite any other provision of this Part, if a certificate under section 38.13 or 38.41 of the Canada Evidence Act prohibiting the disclosure of information contained in a record is issued after the filing of a complaint under this Part in relation to a request for access to that information,
 
 (a) all proceedings under this Part in respect of the complaint, including an investigation, appeal or judicial review, are discontinued;
 
