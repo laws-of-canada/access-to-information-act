@@ -138,9 +138,9 @@ Canada–Newfoundland and Labrador Offshore Petroleum Board
 
 Office Canada — Terre-Neuve-et-Labrador des hydrocarbures extracôtiers
 
-Canada-Nova Scotia Offshore Petroleum Board
+Canada–Nova Scotia Offshore Energy Regulator
 
-Office Canada — Nouvelle-Écosse des hydrocarbures extracôtiers
+Régie Canada — Nouvelle-Écosse de l’énergie extracôtière
 
 Canada Revenue Agency
 

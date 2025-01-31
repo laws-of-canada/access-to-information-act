@@ -64,9 +64,9 @@ Loi de mise en oeuvre de l’Accord atlantique Canada — Terre-Neuve-et-Labrado
 
 section 119 and subsection 205.086(1)
 
-Canada-Nova Scotia Offshore Petroleum Resources Accord Implementation Act, S.C. 1988, c. 28
+Canada–Nova Scotia Offshore Petroleum Resources Accord Implementation and Offshore Renewable Energy Management Act, S.C. 1988, c. 28
 
-Loi de mise en œuvre de l’Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers, L.C. 1988, ch. 28
+Loi de mise en œuvre de l’Accord Canada — Nouvelle-Écosse sur les hydrocarbures extracôtiers et sur la gestion de l’énergie renouvelable extracôtière, L.C. 1988, ch. 28
 
 section 122 and subsection 210.087(1)
 
