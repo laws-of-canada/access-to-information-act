@@ -354,6 +354,10 @@ Military Police Complaints Commission
 
 Commission d’examen des plaintes concernant la police militaire
 
+Miscarriage of Justice Review Commission
+
+Commission d’examen des erreurs du système judiciaire
+
 Montreal Port Authority
 
 Administration portuaire de Montréal
