@@ -58,9 +58,9 @@ Code canadien du travail
 
 subsection 144(3)
 
-Canada–Newfoundland and Labrador Atlantic Accord Implementation Act
+Canada–Newfoundland and Labrador Atlantic Accord Implementation and Offshore Renewable Energy Management Act
 
-Loi de mise en oeuvre de l’Accord atlantique Canada — Terre-Neuve-et-Labrador
+Loi de mise en oeuvre de l’Accord atlantique Canada — Terre-Neuve-et-Labrador et sur la gestion de l’énergie renouvelable extracôtière
 
 section 119 and subsection 205.086(1)
 
