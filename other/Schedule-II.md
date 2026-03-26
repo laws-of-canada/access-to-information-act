@@ -8,7 +8,7 @@ Aeronautics Act
 
 Loi sur l’aéronautique
 
-subsections 4.79(1), 6.5(5), 22(2) and 24.2(4)
+subsection 4.79(1), section 5.32 and subsections 6.5(5), 22(2) and 24.2(4)
 
 Anti-Inflation Act, S.C. 1974-75-76, c. 75
 
@@ -136,6 +136,12 @@ Loi sur la concurrence
 
 subsections 29(1), 29.1(5) and 29.2(5)
 
+Consumer-Driven Banking Act
+
+Loi sur les services bancaires axés sur les consommateurs
+
+sections 131 and 132
+
 Corporations and Labour Unions Returns Act
 
 Loi sur les déclarations des personnes morales et des syndicats
@@ -171,12 +177,6 @@ Department of Industry Act
 Loi sur le ministère de l’Industrie
 
 subsection 16(2)
-
-Digital Services Tax Act
-
-Loi sur la taxe sur les services numériques
-
-section 108
 
 DNA Identification Act
 
@@ -255,6 +255,12 @@ Hazardous Products Act
 Loi sur les produits dangereux
 
 section 12
+
+High Speed-Rail Network Act
+
+Loi sur le réseau ferroviaire à grande vitesse
+
+subsections 25(1) and (2)
 
 Impact Assessment Act
 
@@ -344,7 +350,7 @@ Proceeds of Crime (Money Laundering) and Terrorist Financing Act
 
 Loi sur le recyclage des produits de la criminalité et le financement des activités terroristes
 
-paragraphs 55(1)(a), (d) and (e)
+subsection 9.11(1) and paragraphs 55(1)(a), (d) and (e)
 
 Railway Safety Act
 
