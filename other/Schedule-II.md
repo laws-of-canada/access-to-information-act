@@ -40,6 +40,12 @@ Loi sur la Société d’assurance-dépôts du Canada
 
 subsection 45.3(1)
 
+Canada Development Investment Corporation Act
+
+Loi sur la Corporation de développement des investissements du Canada
+
+section 21
+
 Canada Elections Act
 
 Loi électorale du Canada
