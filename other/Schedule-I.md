@@ -426,6 +426,10 @@ Office of the Chief Electoral Officer
 
 Bureau du directeur général des élections
 
+Office of the Commissioner for Modern Treaty Implementation
+
+Commissariat à la mise en oeuvre des traités modernes
+
 Office of the Commissioner of Lobbying
 
 Commissariat au lobbying
